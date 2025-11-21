@@ -1,0 +1,35 @@
+**/*.mlmodel
+*.mlmodel
+
+# Secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.p8
+*.cer
+*.keystore
+secrets/
+private/
+
+# Xcode/Swift
+DerivedData/
+build/
+.build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# macOS
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Arduino/PlatformIO
+.pio/
+.pioenvs/
